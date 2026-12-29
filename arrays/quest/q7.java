@@ -7,8 +7,12 @@ public class q7 {
             {4,5,6}
         };
 
+        int[][] newarr;
+
         for(int i = 0;i<arr.length;i++){
-            
+            for(int j=i;j<=i;j++){
+                
+            }
         }
     }
 }
