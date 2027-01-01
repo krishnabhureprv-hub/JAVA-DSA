@@ -10,7 +10,7 @@ public class s10{
             if(num%i == 0){
                 System.out.println("not prime");
             }else{
-                System.out.println("prime");
+                System.out.println("prime digit");
             }
         }
     }
