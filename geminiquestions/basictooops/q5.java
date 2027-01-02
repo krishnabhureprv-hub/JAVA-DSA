@@ -2,7 +2,8 @@ package geminiquestions.basictooops;
 
 import java.util.Arrays;
 
-public class q5 {
+public class
+q5 {
     public static void main(String[] args) {
         int[] arr = {2, 1, 4, 4, 2, 7, 6, 3, 7, 3, 6, 3};
         int k = 5;
